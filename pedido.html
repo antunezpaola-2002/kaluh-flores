@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hacer Pedido | KALUH</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpeg" alt="Logo KALUH" class="logo-header">
+        <h1>KALUH</h1>
+        <p>Creatividad en cada pétalo</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Catálogo</a>
+        <a href="pedido.html">Pedidos</a>
+        <a href="tips.html">Tips</a>
+    </nav>
+
+    <div class="container">
+        <h2>Personaliza tu Detalle</h2>
+        <p>Completa los datos a continuación para procesar tu pedido. Nos pondremos en contacto contigo para coordinar la entrega.</p>
+
+        <form action="#">
+            <label for="nombre">Tu Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. María Pérez" required>
+
+            <label for="whatsapp">WhatsApp de contacto:</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ej. 9900-0000" required>
+
+            <label for="modelo">Elige tu Arreglo KALUH:</label>
+            <select id="modelo" name="modelo" required>
+                <option value="" disabled selected>Selecciona un diseño...</option>
+                <option value="pasion-clasica">Pasión Clásica (L. 1,250)</option>
+                <option value="corazon-romantico">Corazón Romántico (L. 2,100)</option>
+                <option value="sol-vida">Sol de Mi Vida (L. 1,850)</option>
+                <option value="caja-te-amo">Caja "Te Amo" (L. 1,450)</option>
+                <option value="letra-personalizada">Letra Personalizada (L. 1,150)</option>
+                <option value="dulce-detalle">Dulce Detalle (L. 950)</option>
+                <option value="brillo-solar">Brillo Solar (L. 650)</option>
+                <option value="orgullo-kaluh">Orgullo Kaluh (L. 800)</option>
+            </select>
+
+            <label for="mensaje">Dedicatoria para la tarjeta:</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí el mensaje que quieres que incluyamos en tu detalle..."></textarea>
+            <p class="form-nota">* Las tarjetas son diseñadas a mano con caligrafía creativa.</p>
+
+            <label for="fecha">Fecha de entrega deseada:</label>
+            <input type="date" id="fecha" name="fecha" required>
+
+            <br>
+            <button type="submit" class="btn">Confirmar Mi Pedido</button>
+        </form>
+    </div>
+
+    <footer>
+        <p><b>KALUH Arreglos Florales</b><br>
+        Haciendo tus sentimientos realidad.<br>
+        © 2026 | San Pedro Sula, Honduras.</p>
+    </footer>
+
+</body>
+</html>

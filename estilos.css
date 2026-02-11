@@ -1,0 +1,204 @@
+/* DISEÑO GENERAL Y BASE */
+body {
+    background-color: #FFF5F7; 
+    font-family: 'Poppins', sans-serif; 
+    color: #4A4A4A; 
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO (HEADER) */
+header {
+    background: linear-gradient(135deg, #F06292, #FF8A80); 
+    color: white;
+    padding: 20px 0; 
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(240, 98, 146, 0.2);
+}
+
+header h1 {
+    font-size: 2.5rem; 
+    margin: 5px 0;
+    letter-spacing: 4px; 
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 1rem;
+    margin: 0; 
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.logo-header {
+    width: 90px; 
+    height: 90px; 
+    border-radius: 50%; 
+    border: 3px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    object-fit: cover; 
+    margin-bottom: 5px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav {
+    display: flex; 
+    justify-content: center; 
+    background: white;
+    padding: 15px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #FCE4EC;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+nav a {
+    text-decoration: none;
+    color: #AD1457; 
+    font-weight: 600;
+    margin: 0 20px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease; 
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #FF8A80; 
+    transform: translateY(-2px); 
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 850px; 
+    margin: 40px auto; 
+    padding: 40px;
+    background: white;
+    border-radius: 30px; 
+    box-shadow: 0 20px 40px rgba(240, 98, 146, 0.08);
+    text-align: center;
+}
+
+h2 {
+    color: #880E4F;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+/* BOTÓN DE IR A CATALOGO */
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #F06292;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px; 
+    font-weight: 600;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1); 
+transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #EC407A;
+    box-shadow: 0 10px 25px rgba(240, 98, 146, 0.4);
+    transform: scale(1.05);
+
+/* IMÁGENES Y TARJETAS */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.img-tarjeta {
+    border-radius: 20px;
+    margin: 20px 0;
+    border: 8px solid #FCE4EC; 
+    transition: transform 0.4s ease;
+}
+
+.img-tarjeta:hover {
+    transform: rotate(-1deg) scale(1.02); 
+}
+
+/* CATÁLOGO EN CUADRÍCULA */
+.productos-grid {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.producto-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(240, 98, 146, 0.1);
+    border: 1px solid #FCE4EC;
+    transition: transform 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-10px); 
+}
+
+.producto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 15px;
+}
+
+.precio {
+    color: #AD1457;
+    font-weight: bold;
+    font-size: 1.3rem;
+    display: block;
+    margin: 10px 0;
+}
+
+/* FORMULARIO DE CONTACTO */
+form {
+    display: flex;
+    flex-direction: column; 
+    text-align: left;
+    gap: 15px;
+}
+
+label {
+    font-weight: 600;
+    color: #AD1457;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 2px solid #FCE4EC;
+    border-radius: 12px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #F06292; 
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #FCE4EC;
+    padding: 30px;
+    margin-top: 60px;
+    color: #880E4F;
+    text-align: center;
+    border-top: 2px solid #F8BBD0;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 600px) {
+    div[style*="display: flex"] {
+        flex-direction: column !important; 
+        text-align: center !important;
+    }
+}
