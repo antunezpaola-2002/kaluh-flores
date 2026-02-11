@@ -1,26 +1,30 @@
-/* DISEÑO GENERAL Y BASE */
+
+
 body {
-    background-color: #FFF5F7; 
-    font-family: 'Poppins', sans-serif; 
-    color: #4A4A4A; 
+    background-color: #FFF5F7; /* Blanco rosado muy suave */
+    font-family: 'Poppins', sans-serif;
+    color: #4A4A4A;
     margin: 0;
     padding: 0;
     line-height: 1.6;
 }
 
-/* ENCABEZADO (HEADER) */
+
+/* =========================================
+   ENCABEZADO (HEADER) - AHORA MÁS ANGOSTO
+   ========================================= */
 header {
-    background: linear-gradient(135deg, #F06292, #FF8A80); 
+    background: linear-gradient(135deg, #F06292, #FF8A80);
     color: white;
-    padding: 20px 0; 
+    padding: 20px 0; /* Reducido de 50px a 20px para hacerlo más angosto */
     text-align: center;
     box-shadow: 0 4px 15px rgba(240, 98, 146, 0.2);
 }
 
 header h1 {
-    font-size: 2.5rem; 
-    margin: 5px 0;
-    letter-spacing: 4px; 
+    font-size: 2.5rem; /* Reducido de 3.5rem para que no se vea gigante en el espacio angosto */
+    margin: 5px 0; /* Margen mínimo */
+    letter-spacing: 4px;
     font-weight: 600;
     text-transform: uppercase;
 }
@@ -35,20 +39,20 @@ header p {
 .logo-header {
     width: 90px; 
     height: 90px; 
-    border-radius: 50%; 
+    border-radius: 50%;
     border: 3px solid white;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    object-fit: cover; 
+    object-fit: cover;
     margin-bottom: 5px;
 }
 
-/* MENÚ DE NAVEGACIÓN */
+
 nav {
-    display: flex; 
-    justify-content: center; 
+    display: flex;
+    justify-content: center;
     background: white;
     padding: 15px 0;
-    position: sticky; 
+    position: sticky;
     top: 0;
     z-index: 1000;
     border-bottom: 2px solid #FCE4EC;
@@ -61,22 +65,22 @@ nav a {
     font-weight: 600;
     margin: 0 20px;
     font-size: 0.95rem;
-    transition: all 0.3s ease; 
+    transition: all 0.3s ease;
     text-transform: uppercase;
 }
 
 nav a:hover {
     color: #FF8A80; 
-    transform: translateY(-2px); 
+    transform: translateY(-2px);
 }
 
-/* CONTENEDOR PRINCIPAL */
+
 .container {
-    max-width: 850px; 
-    margin: 40px auto; 
+    max-width: 850px;
+    margin: 40px auto;
     padding: 40px;
     background: white;
-    border-radius: 30px; 
+    border-radius: 30px;
     box-shadow: 0 20px 40px rgba(240, 98, 146, 0.08);
     text-align: center;
 }
@@ -87,17 +91,23 @@ h2 {
     margin-bottom: 20px;
 }
 
-/* BOTÓN DE IR A CATALOGO */
+p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+
 .btn {
     display: inline-block;
     padding: 14px 35px;
     background-color: #F06292;
     color: white;
     text-decoration: none;
-    border-radius: 50px; 
+    border-radius: 50px;
     font-weight: 600;
-    box-shadow: 0px 5px 15px rgba(0,0,0,0.1); 
-transition: 0.3s;
+    font-size: 1rem;
+    box-shadow: 0 6px 20px rgba(240, 98, 146, 0.3);
+    transition: all 0.3s ease;
     border: none;
     cursor: pointer;
 }
@@ -106,8 +116,9 @@ transition: 0.3s;
     background-color: #EC407A;
     box-shadow: 0 10px 25px rgba(240, 98, 146, 0.4);
     transform: scale(1.05);
+}
 
-/* IMÁGENES Y TARJETAS */
+
 img {
     max-width: 100%;
     height: auto;
@@ -116,22 +127,45 @@ img {
 .img-tarjeta {
     border-radius: 20px;
     margin: 20px 0;
-    border: 8px solid #FCE4EC; 
+    border: 8px solid #FCE4EC;
     transition: transform 0.4s ease;
 }
 
 .img-tarjeta:hover {
-    transform: rotate(-1deg) scale(1.02); 
+    transform: rotate(-1deg) scale(1.02);
 }
 
-/* CATÁLOGO EN CUADRÍCULA */
+
+footer {
+    background-color: #FCE4EC;
+    padding: 30px;
+    margin-top: 60px;
+    color: #880E4F;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 2px solid #F8BBD0;
+}
+
+footer b {
+    font-size: 1.1rem;
+}
+
+@media (max-width: 600px) {
+    div[style*="display: flex"] {
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+}
+
+/* Cuadrícula del Catálogo */
 .productos-grid {
-    display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
     margin-top: 30px;
 }
 
+/* Estilo de cada Tarjeta de Producto */
 .producto-card {
     background: white;
     border-radius: 20px;
@@ -142,14 +176,16 @@ img {
 }
 
 .producto-card:hover {
-    transform: translateY(-10px); 
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(240, 98, 146, 0.2);
 }
 
 .producto-card img {
     width: 100%;
     height: 200px;
-    object-fit: cover; 
+    object-fit: cover;
     border-radius: 15px;
+    margin-bottom: 15px;
 }
 
 .precio {
@@ -160,10 +196,10 @@ img {
     margin: 10px 0;
 }
 
-/* FORMULARIO DE CONTACTO */
+/* Estilos para el Formulario de Pedidos */
 form {
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     text-align: left;
     gap: 15px;
 }
@@ -171,34 +207,32 @@ form {
 label {
     font-weight: 600;
     color: #AD1457;
+    margin-bottom: 5px;
 }
 
 input, select, textarea {
     padding: 12px;
     border: 2px solid #FCE4EC;
     border-radius: 12px;
-    font-family: inherit;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
     outline: none;
     transition: border-color 0.3s;
 }
 
 input:focus, select:focus, textarea:focus {
-    border-color: #F06292; 
-
-/* PIE DE PÁGINA */
-footer {
-    background-color: #FCE4EC;
-    padding: 30px;
-    margin-top: 60px;
-    color: #880E4F;
-    text-align: center;
-    border-top: 2px solid #F8BBD0;
+    border-color: #F06292;
 }
 
-/* DISEÑO PARA CELULARES */
-@media (max-width: 600px) {
-    div[style*="display: flex"] {
-        flex-direction: column !important; 
-        text-align: center !important;
-    }
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-nota {
+    font-size: 0.85rem;
+    color: #880E4F;
+    font-style: italic;
+    margin-top: -10px;
+    margin-bottom: 10px;
 }
